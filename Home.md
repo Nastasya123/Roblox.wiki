@@ -1,4 +1,4 @@
-Welcome to the Roblox wiki!
+Welcome to the Roblox!
 
 Содержание: 
 
